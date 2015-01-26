@@ -1,0 +1,19 @@
+##Welcome to the cwru-ros-pkg-hydro wiki!
+This wiki will serve as the go-to knowledge base of code written for Case Western Reserve University's Mobile Robotics Laboratory.  All wiki pages should be listed on the right, important ones should be listed below, as well!
+
+***
+####EECS 376/476: Mobile Robotics
+Welcome to Mobile Robotics.  Below there are some useful links for setting up your lab computer account, keeping your fork of the repository synced, as well as some other useful stuff.
+
+* [**Lab account setup**](https://github.com/cwru-robotics/cwru_376_student/wiki/Lab-Account-Setup)
+* [**Keeping your repositories synced**](https://github.com/cwru-robotics/cwru_376_student/wiki/Keeping-Your-Repositories-Synced)
+* [Ubuntu / ROS hydro environment installation](https://github.com/cwru-robotics/cwru_376_student/wiki/Environment-Installation)
+* [Useful links] (https://github.com/cwru-robotics/cwru_376_student/wiki/Useful-Links)
+
+***
+####General
+General links for information on how to use and write code for the lab's mobile robots.
+
+#####Supported Robots
+* Jinx (Pending..)
+* Abby (Pending..)
