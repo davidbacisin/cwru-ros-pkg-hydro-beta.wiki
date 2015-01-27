@@ -39,23 +39,32 @@ A caveat of using a virtual machine is that oftentimes the level of graphics sup
 
 3) To get your ROS workspace set up, `mkdir ~/ros_workspace/`
 
-4) You can now clone class repositories into your ros_workspace.
-* `git clone https://github.com/cwru-robotics/cwru_base_hydro.git`
-* `git clone https://github.com/cwru-robotics/cwru_376_student.git`
+4) You can now your fork of the class repository into your ros_workspace.
+* `git clone https://github.com/USERNAME/cwru-ros-pkg-hydro-USERNAME.git` (Be sure to change USERNAME)
 
 5) After the repositories are cloned into your ~/ros_workspace, add their setups to your bashrc
-* `echo "source ~/ros_workspace/cwru_base_hydro/catkin/devel/setup.bash" >> ~/.bashrc`
-* `echo "source ~/ros_workspace/cwru_376_YOURUSERNAME/catkin/devel/setup.bash" >> ~/.bashrc` (be sure to change this)
+* `echo "source ~/ros_workspace/cwru-ros-pkg-hydro-USERNAME/catkin/devel/setup.bash" >> ~/.bashrc` (Be sure to change USERNAME)
 * `source ~/.bashrc`
 
 ###Using catkin_make on your own machines instead of cwru_make
 1) Install catkin_simple
-* `cd ~/ros_workpace/cwru_376_YOURUSERNAME/utils/cwru_debs`
+* `cd ~/ros_workpace/cwru-ros-pkg-hydro-USERNAME/utils/376_utils/cwru_debs`
 * `sudo dpkg -i catkin-simple-hydro_20140101-1_amd64.deb`
 
 2) You should now be able to run catkin_make instead of cwru_make from your catkin directory inside your repository.  Instead of cwru_create_pkg, it's catkin_create_pkg.
 
-###Installing HKU/CWRU_utils (not _quite_ working.. use catkin_make until this works)
+###Installing STDR w/ Glennan Map
+1) To install STDR sim run this command in terminal
+* `sudo apt-get install ros-hydro-stdr-simulator`
+
+2) After that is finished installing, install the maps.
+* `roscd stdr_resources/maps`
+* `sudo cp ~/ros_workspace/cwru_376_YOURUSERNAME/worlds/2nd_floor_one_door.yaml .`
+* `sudo cp ~/ros_workspace/cwru_376_YOURUSERNAME/worlds/2nd_floor_one_door_stage.pgm .`
+
+3) You should now be able to do `roslaunch cwru_376_launchers stdr_glennan_2.launch`
+
+###Installing HKU/CWRU_utils (Nor working yet, please use catkin_make until this works)
 As of 1/18/15, this is not quite working.  At first it seems that everything is fine, but then apt comes up with an error, then after running apt-get -f, everything breaks.  Looking for a solution.
 
 1) Install hku-drc-class-hydro and catkin-simple-hydro debian files from /utils/cwru_debs
@@ -78,13 +87,3 @@ As of 1/18/15, this is not quite working.  At first it seems that everything is 
 4) Add the setup script to your bashrc
 * `echo ". /opt/hku_drc_class_scripts/setup.sh" >> ~/.bashrc` 
 
-###Installing STDR w/ Glennan Map
-1) To install STDR sim run this command in terminal
-* `sudo apt-get install ros-hydro-stdr-simulator`
-
-2) After that is finished installing, install the maps.
-* `roscd stdr_resources/maps`
-* `sudo cp ~/ros_workspace/cwru_376_YOURUSERNAME/worlds/2nd_floor_one_door.yaml .`
-* `sudo cp ~/ros_workspace/cwru_376_YOURUSERNAME/worlds/2nd_floor_one_door_stage.pgm .`
-
-3) You should now be able to do `roslaunch cwru_376_launchers stdr_glennan_2.launch`
