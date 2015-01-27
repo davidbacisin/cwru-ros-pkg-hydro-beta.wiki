@@ -59,8 +59,8 @@ A caveat of using a virtual machine is that oftentimes the level of graphics sup
 
 2) After that is finished installing, install the maps.
 * `roscd stdr_resources/maps`
-* `sudo cp ~/ros_workspace/cwru_376_YOURUSERNAME/worlds/2nd_floor_one_door.yaml .`
-* `sudo cp ~/ros_workspace/cwru_376_YOURUSERNAME/worlds/2nd_floor_one_door_stage.pgm .`
+* `sudo cp ~/ros_workspace/cwru-ros-pkg-USERNAME/worlds/2nd_floor_one_door.yaml .`
+* `sudo cp ~/ros_workspace/cwru-ros-pkg-USERNAME/worlds/2nd_floor_one_door_stage.pgm .`
 
 3) You should now be able to do `roslaunch cwru_376_launchers stdr_glennan_2.launch`
 
@@ -86,4 +86,3 @@ As of 1/18/15, this is not quite working.  At first it seems that everything is 
 
 4) Add the setup script to your bashrc
 * `echo ". /opt/hku_drc_class_scripts/setup.sh" >> ~/.bashrc` 
-
