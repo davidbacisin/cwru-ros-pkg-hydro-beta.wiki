@@ -15,5 +15,5 @@ Welcome to Mobile Robotics.  Below there are some useful links for setting up yo
 General links for information on how to use and write code for the lab's mobile robots.
 
 #####Supported Robots
-* Jinx (Pending..)
-* Abby (Pending..)
+* [Jinx](https://github.com/cwru-robotics/cwru-ros-pkg-hydro/wiki/Jinx) (Pending full support)
+* [Abby](https://github.com/cwru-robotics/cwru-ros-pkg-hydro/wiki/Abby) (Pending..)
