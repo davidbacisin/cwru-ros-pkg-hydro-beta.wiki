@@ -5,6 +5,7 @@ This wiki will serve as the go-to knowledge base of code written for Case Wester
 ####EECS 376/476: Mobile Robotics
 Welcome to Mobile Robotics.  Below there are some useful links for setting up your lab computer account, keeping your fork of the repository synced, as well as some other useful stuff.
 
+* [**Moving to the new codebase**](https://github.com/cwru-robotics/cwru-ros-pkg-hydro/wiki/Moving-to-the-new-codebase) (You'll need to do this!)
 * [**Lab account setup**](https://github.com/cwru-robotics/cwru-ros-pkg-hydro/wiki/Lab-Account-Setup)
 * [**Keeping your repositories synced**](https://github.com/cwru-robotics/cwru-ros-pkg-hydro/wiki/Keeping-Your-Repositories-Synced)
 * [Ubuntu / ROS hydro environment installation](https://github.com/cwru-robotics/cwru-ros-pkg-hydro/wiki/Environment-Installation)
