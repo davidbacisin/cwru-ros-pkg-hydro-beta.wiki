@@ -22,7 +22,7 @@ You will have to perform these steps on each of the three lab computers upon you
 3. Again `source ~/.bashrc`
 
 ####To avoid having to source your devel/setup.bash(es) each time you open a new terminal...
-1. `echo "source ~/ros_workspace/cwru-ros-pkg-USERNAME/catkin/devel/setup.bash" >> ~/.bashrc` (Be sure to change USERNAME)
+1. `echo "source ~/ros_workspace/cwru-ros-pkg-hydro-USERNAME/catkin/devel/setup.bash" >> ~/.bashrc` (Be sure to change USERNAME)
 2. source ~/.bashrc
 
 ####Other non-essential but very useful things you may want to do...
