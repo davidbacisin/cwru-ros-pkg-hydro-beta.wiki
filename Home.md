@@ -15,6 +15,9 @@ Welcome to Mobile Robotics.  Below there are some useful links for setting up yo
 ####General
 General links for information on how to use and write code for the lab's mobile robots.
 
+#####Development
+* [ATLAS1 Remote Access](https://github.com/cwru-robotics/cwru-ros-pkg-hydro/wiki/Remote-Access-For-ATLAS1)
+
 #####Supported Robots
 * [Jinx](https://github.com/cwru-robotics/cwru-ros-pkg-hydro/wiki/Jinx) (Pending full support)
 * [Abby](https://github.com/cwru-robotics/cwru-ros-pkg-hydro/wiki/Abby) (Pending..)
