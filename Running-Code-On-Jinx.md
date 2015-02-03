@@ -18,6 +18,15 @@ Jinx is one of the Mobile Robotics Lab's wheelchair-base robots.  It is equipped
 5. You should now be logged in to Jinx as student from a remote terminal, ready to copy and run your code.
 
 #### 3) Copying your code to Jinx via git (requires internet connection)
+1. Before connecting Jinx to the internet so you can pull your code, make sure that you are already SSH'd in.
+2. Attach an ethernet cable to Jinx's router's "Internet" port.
+3. Try pinging google until you get a result. `ping google.com`
+4. Once you get a result, you are good to go to pull your code off github.
+5. `git pull http://yourrepourl.git` inside ~/ros_workspace
+6. `catkin_make` your project inside it's catkin directory until it compiles. (Might mess up a few times for a weird reason that's on the TODO to fix)
+7. Once it makes, to register all of your code with ROS, `source devel/setup.bash`
+8. You could put this step inside the bashrc if you really want, but please make sure only one is in there at a time, otherwise you get a bunch of errors every time you open up the terminal.
+9. You should now be able to `roslaunch` or `rosrun` your code!
 
 
 #### 4) Copying your code to Jinx via SCP (no internet connection)
