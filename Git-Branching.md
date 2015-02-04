@@ -1,4 +1,4 @@
-To move to an existing branch:
+To switch to an existing branch:
 `git checkout branch-name`
 
 To create a new branch and move to it:
