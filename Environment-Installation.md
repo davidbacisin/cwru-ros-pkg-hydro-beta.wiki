@@ -48,7 +48,7 @@ A caveat of using a virtual machine is that oftentimes the level of graphics sup
 
 ###Using catkin_make on your own machines instead of cwru_make
 1) Install catkin_simple
-* `cd ~/ros_workpace/cwru-ros-pkg-hydro-USERNAME/utils/376_utils/cwru_debs`
+* `cd ~/ros_workspace/cwru-ros-pkg-hydro-USERNAME/utils/376_utils/cwru_debs`
 * `sudo dpkg -i catkin-simple-hydro_20140101-1_amd64.deb`
 
 2) You should now be able to run catkin_make instead of cwru_make from your catkin directory inside your repository.  Instead of cwru_create_pkg, it's catkin_create_pkg.
