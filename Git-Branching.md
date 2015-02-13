@@ -8,6 +8,9 @@ To switch to an existing branch:
 To create a new branch and switch to it:
 `git checkout -b branch-name`
 
+To get a new branch from remote:
+`git checkout -b branch-name --track`
+
 When you `git push`, you must be on the branch that you want to push. If you created a new branch, then to push that branch, you will need to do:
 `git push -u`
 
